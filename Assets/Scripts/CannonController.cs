@@ -41,6 +41,7 @@ public class CannonController : MonoBehaviour
         Vector3 initialVelocity = _muzzle.forward * _launchSpeed;
 
         GameObject shell = Instantiate(_projectile, _muzzle.position, Quaternion.identity);
+        shell.GetComponent<Rigidbody>().AddForce(initialVelocity, ForceMode.Force);
     }
 
     private void UpdateTrajectory()

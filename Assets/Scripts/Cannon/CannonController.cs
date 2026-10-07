@@ -1,4 +1,3 @@
-using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -10,8 +9,11 @@ public class CannonController : MonoBehaviour
 
     [SerializeField] private float _launchSpeed = 40f;
 
-    [SerializeField] private float _mass = 1f;
-    [SerializeField] private float _radius = 0.1f;
+    private float _mass = 1f;
+    private float _radius = 0.1f;
+    private float _dragCoefficient = 0.47f;
+    private float _airDensity = 1.225f;
+    private Vector3 _wind = Vector3.zero;
 
     private void Awake()
     {
@@ -19,10 +21,14 @@ public class CannonController : MonoBehaviour
             _trajectoryRenderer = GetComponent<TrajectoryRenderer>();
     }
 
+    private void Start()
+    {
+        UpdateTrajectory();
+    }
+
     private void Update()
     {
         HandleKeyboardInput();
-        UpdateTrajectory();
     }
 
     private void HandleKeyboardInput()
@@ -31,16 +37,23 @@ public class CannonController : MonoBehaviour
         if (keyboard == null) return;
 
         if (keyboard.spaceKey.wasPressedThisFrame)
-            Fire();
+        {
+            Vector3 initialVelocity = _muzzle.forward * _launchSpeed;
+            Fire(initialVelocity);
+            _mass = Random.Range(0.1f, 1f);
+            _radius = Random.Range(0.1f, 1f);
+            UpdateTrajectory();
+        }
     }
 
-    private void Fire()
+    private void Fire(Vector3 initialVelocity)
     {
-        if (_projectile == null || _muzzle == null) return;
+        if (_projectile == null) return;
 
-        Vector3 initialVelocity = _muzzle.forward * _launchSpeed;
-
-        GameObject shell = Instantiate(_projectile, _muzzle.position, Quaternion.identity);
+        GameObject core = Instantiate(_projectile, _muzzle.position, Quaternion.identity);
+        core.transform.localScale = new Vector3(_radius, _radius, _radius);
+        var drag = core.GetComponent<QuadraticDrag>();
+        drag.SetPhysicalParams(_mass, _radius, _dragCoefficient, _airDensity, _wind, initialVelocity);
     }
 
     private void UpdateTrajectory()
@@ -48,6 +61,6 @@ public class CannonController : MonoBehaviour
         if (_muzzle == null || _trajectoryRenderer == null) return;
 
         Vector3 initialVelocity = _muzzle.forward * _launchSpeed;
-        _trajectoryRenderer.DrawVacuum(_muzzle.position, initialVelocity);
+        _trajectoryRenderer.DrawWithAirEulerClipped(_muzzle.position, initialVelocity, _radius, _mass);
     }
 }

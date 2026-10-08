@@ -44,12 +44,12 @@ public class TrajectoryRenderer : MonoBehaviour
             Vector3 nextV = v + a * dt;
             Vector3 nextP = p + nextV * dt;
 
-            //if (Physics.SphereCast(p, projectileRadius, (nextP - p).normalized,
-            //        out RaycastHit hit, (nextP - p).magnitude))
-            //{
-            //    _line.SetPosition(count++, hit.point);
-            //    break;
-            //}
+            if (Physics.SphereCast(p, projectileRadius, (nextP - p).normalized,
+                    out RaycastHit hit, (nextP - p).magnitude) && !hit.transform.gameObject.CompareTag("Projectile"))
+            {
+                _line.SetPosition(count++, hit.point);
+                break;
+            }
 
             _line.SetPosition(count++, p);
             p = nextP;

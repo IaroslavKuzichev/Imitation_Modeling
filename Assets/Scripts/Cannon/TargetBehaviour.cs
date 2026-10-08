@@ -24,6 +24,8 @@ public class TargetBehaviour : MonoBehaviour
         if (collision.gameObject.CompareTag("Projectile"))
         {
             _rb.useGravity = true;
+            CannonController.HitCount += 1;
+            Debug.Log($"Кол-во попаданий {CannonController.HitCount}");
         }
     }
 }

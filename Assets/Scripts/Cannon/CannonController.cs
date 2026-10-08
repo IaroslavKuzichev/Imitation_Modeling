@@ -14,6 +14,7 @@ public class CannonController : MonoBehaviour
     private float _dragCoefficient = 0.47f;
     private float _airDensity = 1.225f;
     private Vector3 _wind = Vector3.zero;
+    public static int HitCount;
 
     private void Awake()
     {
@@ -42,7 +43,7 @@ public class CannonController : MonoBehaviour
             Vector3 initialVelocity = _muzzle.forward * _launchSpeed;
             Fire(initialVelocity);
             _mass = Random.Range(0.2f, 1f);
-            _radius = Random.Range(0.1f, 0.5f);
+            _radius = Random.Range(0.35f, 0.5f);
         }
     }
 

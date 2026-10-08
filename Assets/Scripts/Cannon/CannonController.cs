@@ -29,6 +29,7 @@ public class CannonController : MonoBehaviour
     private void Update()
     {
         HandleKeyboardInput();
+        UpdateTrajectory();
     }
 
     private void HandleKeyboardInput()
@@ -40,9 +41,8 @@ public class CannonController : MonoBehaviour
         {
             Vector3 initialVelocity = _muzzle.forward * _launchSpeed;
             Fire(initialVelocity);
-            _mass = Random.Range(0.1f, 1f);
-            _radius = Random.Range(0.1f, 1f);
-            UpdateTrajectory();
+            _mass = Random.Range(0.2f, 1f);
+            _radius = Random.Range(0.1f, 0.5f);
         }
     }
 

@@ -28,7 +28,8 @@ public class CannonMovement : MonoBehaviour
 
         Vector3 _forward = transform.forward;
         Vector3 _right = transform.right;
-        Vector3 _moveDirection = (_forward.normalized * _cannonMove.y * _movementSpeed) + (_right.normalized * _cannonMove.x * _movementSpeed);
-        transform.position += _moveDirection;
+        Vector3 _moveDirection = (_forward.normalized * _cannonMove.y * _movementSpeed ) + (_right.normalized * _cannonMove.x * _movementSpeed);
+        _moveDirection *= 0.01f;
+        transform.Translate(_moveDirection);
     }
 }

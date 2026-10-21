@@ -695,7 +695,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8abf7629d2859941998b7593a9249af, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CannonMovement
-  _movementSpeed: 0.1
+  _movementSpeed: 5
   _rotationSpeed: 0.5
 --- !u!1 &832575517
 GameObject:
@@ -1091,7 +1091,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6849334323265917329, guid: 836d57cc38149b245ac242a5c69b61f4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.41
+      value: 2.63
       objectReference: {fileID: 0}
     - target: {fileID: 6849334323265917329, guid: 836d57cc38149b245ac242a5c69b61f4, type: 3}
       propertyPath: m_LocalPosition.z

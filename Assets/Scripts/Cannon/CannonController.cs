@@ -10,7 +10,7 @@ public class CannonController : MonoBehaviour
     [SerializeField] private float _launchSpeed = 40f;
 
     private float _mass = 1f;
-    private float _radius = 0.1f;
+    private float _radius = 0.5f;
     private float _dragCoefficient = 0.47f;
     private float _airDensity = 1.225f;
     private Vector3 _wind = Vector3.zero;
@@ -43,7 +43,7 @@ public class CannonController : MonoBehaviour
             Vector3 initialVelocity = _muzzle.forward * _launchSpeed;
             Fire(initialVelocity);
             _mass = Random.Range(0.2f, 1f);
-            _radius = Random.Range(0.35f, 0.5f);
+            _radius = Random.Range(0.25f, 0.5f);
         }
     }
 

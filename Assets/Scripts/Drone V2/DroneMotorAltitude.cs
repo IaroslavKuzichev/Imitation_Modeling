@@ -24,10 +24,10 @@ namespace SimulationCourse
 
             float pitch = (keyboard.wKey.isPressed ? 1f : 0f)
                 - (keyboard.sKey.isPressed ? 1f : 0f);
-            float roll = (keyboard.qKey.isPressed ? 1f : 0f)
-                - (keyboard.eKey.isPressed ? 1f : 0f);
-            float yaw = (keyboard.dKey.isPressed ? 1f : 0f)
-                - (keyboard.aKey.isPressed ? 1f : 0f);
+            float roll = (keyboard.aKey.isPressed ? 1f : 0f)
+                - (keyboard.dKey.isPressed ? 1f : 0f);
+            float yaw = (keyboard.eKey.isPressed ? 1f : 0f)
+                - (keyboard.qKey.isPressed ? 1f : 0f);
 
             // Те же коэффициенты, что в DroneManualAttitude, но момент
             // теперь создают моторы через микшер.

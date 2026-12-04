@@ -1,4 +1,3 @@
-using System;
 using UnityEngine;
 
 namespace Plane
@@ -38,11 +37,11 @@ namespace Plane
             foreach (AeroSurface wing in _wings) stalled = wing.StallDepth > 0f;
 
             HudDrawer.Draw(
-                "Скорость: {v.magnitude:0.0} м/с ({v.magnitude * 3.6f:0} км/ч)   Высота: {transform.position.y:0} м\n" +
-                "Угол атаки: {aoa:0.0} °   Вертикальная: {v.y:0.0} м/с\n" +
-                "Газ: {_controller.ThrottleLevel * 100f:0} %   Тяга: {_engine.Thrust / 1000f:0.00} кН\n" +
-                "Крен {roll:0} °   Тангаж {pitch:0} °   Курс {transform.eulerAngles.y:0} °\n" +
-                "Перегрузка: {_gForce:0.0} g" + "   <b><color=red>СВАЛИВАНИЕ</color></b>");
+                $"Скорость: {v.magnitude:0.0} м/с ({v.magnitude * 3.6f:0} км/ч)   Высота: {transform.position.y:0} м\n" +
+                $"Угол атаки: {aoa:0.0} °   Вертикальная: {v.y:0.0} м/с\n" +
+                $"Газ: {_controller.ThrottleLevel * 100f:0} %   Тяга: {_engine.Thrust / 1000f:0.00} кН\n" +
+                $"Крен {roll:0} °   Тангаж {pitch:0} °   Курс {transform.eulerAngles.y:0} °\n" +
+                $"Перегрузка: {_gForce:0.0} g" + "   <b><color=red>СВАЛИВАНИЕ</color></b>");
         }
     }
 }

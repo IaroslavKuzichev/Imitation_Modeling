@@ -26,7 +26,7 @@ namespace Plane
         [SerializeField] private float _throttleRate = 0.5f;
 
         private float _throttleLevel;
-        private float ThrottleLevel => _throttleLevel;
+        public float ThrottleLevel => _throttleLevel;
 
         private void Awake()
         {

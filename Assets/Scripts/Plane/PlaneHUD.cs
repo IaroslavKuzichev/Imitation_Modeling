@@ -41,7 +41,7 @@ namespace Plane
                 $"Угол атаки: {aoa:0.0} °   Вертикальная: {v.y:0.0} м/с\n" +
                 $"Газ: {_controller.ThrottleLevel * 100f:0} %   Тяга: {_engine.Thrust / 1000f:0.00} кН\n" +
                 $"Крен {roll:0} °   Тангаж {pitch:0} °   Курс {transform.eulerAngles.y:0} °\n" +
-                $"Перегрузка: {_gForce:0.0} g" + "   <b><color=red>СВАЛИВАНИЕ</color></b>");
+                $"Перегрузка: {_gForce:0.0} g" + (stalled ? "   <b><color=red>СВАЛИВАНИЕ</color></b>" : ""));
         }
     }
 }

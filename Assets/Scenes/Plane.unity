@@ -329,7 +329,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Plane.AeroSurface
   _body: {fileID: 1488553117}
   _area: 1.5
-  _liftSlope: 4.5
+  _liftSlope: 4
   _zeroLiftAoa: 0
   _stallAoa: 15
   _cd0: 0.03
@@ -1274,12 +1274,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1450042599}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.13052616, y: 0, z: 0, w: 0.9914449}
-  m_LocalPosition: {x: 0, y: 2.6000001, z: -10}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: 0.13052616, y: -0, z: -0, w: 0.9914449}
+  m_LocalPosition: {x: 0, y: 2.3636363, z: -2.2222223}
+  m_LocalScale: {x: 0.9090909, y: 0.7531499, z: 0.23406905}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1488553118}
+  m_Father: {fileID: 1918241907}
   m_LocalEulerAnglesHint: {x: 15, y: 0, z: 0}
 --- !u!114 &1450042603
 MonoBehaviour:
@@ -1397,7 +1397,6 @@ Transform:
   - {fileID: 1549724821}
   - {fileID: 827056915}
   - {fileID: 1886908028}
-  - {fileID: 1450042602}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1488553119
@@ -1414,8 +1413,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Plane.PlaneController
   _pitch: {fileID: -3741870062498625905, guid: 78f3a7d0e8dca9d46a90df86337f554b, type: 3}
   _roll: {fileID: 2855674226186291806, guid: 78f3a7d0e8dca9d46a90df86337f554b, type: 3}
-  _yaw: {fileID: -6417842648060252791, guid: 78f3a7d0e8dca9d46a90df86337f554b, type: 3}
-  _throttle: {fileID: -1558170372795753503, guid: 78f3a7d0e8dca9d46a90df86337f554b, type: 3}
+  _yaw: {fileID: -1558170372795753503, guid: 78f3a7d0e8dca9d46a90df86337f554b, type: 3}
+  _throttle: {fileID: -6417842648060252791, guid: 78f3a7d0e8dca9d46a90df86337f554b, type: 3}
   _body: {fileID: 1488553117}
   _centerOfMass: {x: 0, y: 0, z: 0}
   _inertiaTensor: {x: 2000, y: 2500, z: 1500}
@@ -1440,8 +1439,8 @@ MonoBehaviour:
   _controller: {fileID: 1488553119}
   _engine: {fileID: 1886908029}
   _wings:
-  - {fileID: 941637022}
   - {fileID: 109285482}
+  - {fileID: 941637022}
 --- !u!1 &1549724820
 GameObject:
   m_ObjectHideFlags: 0
@@ -1687,7 +1686,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1.1, y: 1.1, z: 4.5}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1450042602}
   m_Father: {fileID: 1488553118}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!65 &1918241908

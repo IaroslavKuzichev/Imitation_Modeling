@@ -8,5 +8,4 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Cannon.unity
     guid: 99c9720ab356a0642a771bea13969a05
-  m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 78f3a7d0e8dca9d46a90df86337f554b, type: 3}
+  m_configObjects: {}

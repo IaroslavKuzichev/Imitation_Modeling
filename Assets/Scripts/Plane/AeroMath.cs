@@ -10,7 +10,7 @@ namespace Plane
 
         public static float AngleOfAttack(Vector3 localVelocity)
         {
-            return Mathf.Atan2(localVelocity.y, localVelocity.z);
+            return Mathf.Atan2(-localVelocity.y, localVelocity.z);
         }
 
         public static float LiftCoefficient(float alpha, float slope, float stallAngle, out float stallDepth)
@@ -32,7 +32,7 @@ namespace Plane
             }
 
             float fade = Mathf.Clamp01(1f - (abs - stallAngle - PostStallRange) / (60f * Mathf.Deg2Rad));
-            return sign * clMax *  PostStallLift * fade;
+            return sign * clMax * PostStallLift * fade;
         }
 
         public static float DragCoefficient(float cd0, float inducedFactor, float cl, float alpha, float stallDepth)

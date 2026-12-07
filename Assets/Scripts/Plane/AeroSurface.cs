@@ -46,8 +46,9 @@ namespace Plane
 
             float cl = AeroMath.LiftCoefficient(alpha, _liftSlope, _stallAoa * Mathf.Deg2Rad, out float stallDepth);
             float cd = AeroMath.DragCoefficient(_cd0, _inducedFactor, cl, alpha, stallDepth);
-            float qS = AeroMath.DynamicPressure(speed) * _area;
+            StallDepth = stallDepth;
 
+            float qS = AeroMath.DynamicPressure(speed) * _area;
             Vector3 force = liftAxis * (qS * cl) - flowDir * (qS * cd);
             _body.AddForceAtPosition(force, position, ForceMode.Force);
         }

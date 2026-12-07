@@ -11,8 +11,8 @@ namespace Plane
 
         private float _smoothedThrottle;
 
-        public float Throttle;
-        public float Thrust;
+        public float Throttle { get; set; }
+        public float Thrust { get; private set; }
 
         private void FixedUpdate()
         {

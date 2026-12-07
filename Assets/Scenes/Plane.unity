@@ -170,7 +170,7 @@ MonoBehaviour:
   _stallAoa: 15
   _cd0: 0.03
   _inducedFactor: 0.06
-  _controlAuthority: 0
+  _controlAuthority: 1
 --- !u!1 &697275874
 GameObject:
   m_ObjectHideFlags: 0
@@ -334,7 +334,7 @@ MonoBehaviour:
   _stallAoa: 15
   _cd0: 0.03
   _inducedFactor: 0.06
-  _controlAuthority: 0
+  _controlAuthority: 1
 --- !u!1 &892901852
 GameObject:
   m_ObjectHideFlags: 0
@@ -476,7 +476,7 @@ MonoBehaviour:
   _stallAoa: 15
   _cd0: 0.03
   _inducedFactor: 0.06
-  _controlAuthority: 0
+  _controlAuthority: 1
 --- !u!1 &976922920
 GameObject:
   m_ObjectHideFlags: 0
@@ -535,7 +535,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 56437706132050746a5e0d32dd5dd37f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -625,7 +625,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 56437706132050746a5e0d32dd5dd37f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -715,7 +715,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 56437706132050746a5e0d32dd5dd37f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1044,7 +1044,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 56437706132050746a5e0d32dd5dd37f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1492,7 +1492,7 @@ MonoBehaviour:
   _stallAoa: 15
   _cd0: 0.03
   _inducedFactor: 0.06
-  _controlAuthority: 0
+  _controlAuthority: 1
 --- !u!1 &1624062492
 GameObject:
   m_ObjectHideFlags: 0
@@ -1653,8 +1653,6 @@ MonoBehaviour:
   _maxThrust: 3500
   _zeroThrustSpeed: 80
   _response: 2
-  Throttle: 0
-  Thrust: 0
 --- !u!1 &1918241906
 GameObject:
   m_ObjectHideFlags: 0
@@ -1736,7 +1734,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 56437706132050746a5e0d32dd5dd37f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
